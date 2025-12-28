@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For Khushi ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="magic-container"></div>
+
+    <!-- Starry Background Layers -->
+    <div class="stars-container">
+        <div class="stars"></div>
+        <div class="twinkling"></div>
+    </div>
+
+    <div class="glass-container">
+
+        <!-- PHASE 1: THE GIFT -->
+        <div class="phase active" id="phase-1">
+            <h1>For Someone<br>Very Special</h1>
+            <div class="gift-container" onclick="nextPhase(2)">
+                <div class="click-hint">Tap me!</div>
+                <div class="gift-emoji">🎁</div>
+            </div>
+        </div>
+
+        <!-- PHASE 2: THE BEGINNING -->
+        <div class="phase" id="phase-2">
+            <h1>The Beginning</h1>
+            <div class="img-box">
+                <img src="images/bear_meeting.png" alt="Silly Royale">
+            </div>
+            <p class="scroll-text">
+                Some connections don’t begin with conversations. They begin with presence.<br><br>
+                Back in 2021, during the lockdown, I met you in a game called <em>Silly Royale</em>. We were just part
+                of the same group. There was Cherry, the popular one. And then there was you — quiet, calm, almost
+                invisible to the noise.
+            </p>
+            <button class="btn-magic" onclick="nextPhase(3)">How it started... ✨</button>
+        </div>
+
+        <!-- PHASE 3: THE BOND -->
+        <div class="phase" id="phase-3">
+            <h1>A Memory I'll Always Carry</h1>
+            <p class="scroll-text">
+                What started inside a game didn’t stay there. We exchanged Instagram IDs, and talking to you felt easy.
+                Safe. You became my best friend.<br><br>
+                And I still remember the face reveal. Honestly? You looked like an <strong>angel</strong>. Calm, soft,
+                almost unreal. That moment left a permanent mark on me.
+            </p>
+            <div class="img-box small">
+                <img src="images/bear_meeting.png" alt="Besties">
+            </div>
+            <button class="btn-magic" onclick="nextPhase(4)">But then... 🍂</button>
+        </div>
+
+        <!-- PHASE 4: THE DRIFT -->
+        <div class="phase" id="phase-4">
+            <h1>When Life Took Priority</h1>
+            <p class="scroll-text">
+                Life changed. You entered 12th grade. PCB. The dream of becoming a doctor.<br><br>
+                "I might disappear anytime," you warned me. And you did. One day, I woke up, and your account was gone.
+            </p>
+            <button class="btn-magic" onclick="nextPhase(5)">The Silence 🌑</button>
+        </div>
+
+        <!-- PHASE 5: THE VOID -->
+        <div class="phase" id="phase-5">
+            <h1>The Absence</h1>
+            <div class="img-box">
+                <img src="images/bg_void.png" alt="Void">
+            </div>
+            <p class="scroll-text">
+                That absence changed something inside me. I missed you every single day. You were my closest friend, and
+                suddenly, that comfort was gone. Something felt incomplete.
+            </p>
+            <button class="btn-magic" onclick="nextPhase(6)">Years Later... 🕰️</button>
+        </div>
+
+        <!-- PHASE 6: COMING & GOING -->
+        <div class="phase" id="phase-6">
+            <h1>Coming Back, Leaving Again</h1>
+            <p class="scroll-text">
+                You came back. We talked. I told you how much I missed you.<br>
+                Next day? <strong>Account Deleted.</strong><br><br>
+                It hurt. But I understood later. You were in Kota. NEET prep. You didn't want to disappoint your father
+                or waste his hard-earned money. I respected that, even when it hurt.
+            </p>
+            <button class="btn-magic" onclick="nextPhase(7)">Today... ❤️</button>
+        </div>
+
+        <!-- PHASE 7: INTERACTIVE CARDS -->
+        <div class="phase" id="phase-7">
+            <h1>Just for You</h1>
+            <p>I don't need a gift, because...</p>
+
+            <div class="card-grid">
+                <!-- ROW 1 -->
+                <div class="card-row-1">
+                    <div class="mini-card" onclick="flip(this)">
+                        <div class="mini-card-inner">
+                            <div class="front">❤️</div>
+                            <div class="back">You</div>
+                        </div>
+                    </div>
+                    <div class="mini-card" onclick="flip(this)">
+                        <div class="mini-card-inner">
+                            <div class="front">❤️</div>
+                            <div class="back">Are</div>
+                        </div>
+                    </div>
+                    <div class="mini-card" onclick="flip(this)">
+                        <div class="mini-card-inner">
+                            <div class="front">❤️</div>
+                            <div class="back">My</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ROW 2 -->
+                <div class="card-row-2">
+                    <div class="mini-card" onclick="flip(this)">
+                        <div class="mini-card-inner">
+                            <div class="front">❤️</div>
+                            <div class="back">Best</div>
+                        </div>
+                    </div>
+                    <div class="mini-card" onclick="flip(this)">
+                        <div class="mini-card-inner">
+                            <div class="front">❤️</div>
+                            <div class="back">Friend</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn-magic hidden-btn" id="p7-btn"
+                style="opacity:0; pointer-events:none; transition:opacity 0.5s;" onclick="nextPhase(8)">Continue
+                🥺</button>
+        </div>
+
+        <!-- PHASE 8: THE PROMISE -->
+        <div class="phase" id="phase-8">
+            <h1>The Promise</h1>
+            <p class="scroll-text">
+                Today, after another year, you’re here again.<br><br>
+                You may not fully realize how important you are in my life. Every time you disappeared, I missed you —
+                constantly.<br><br>
+                <strong>Please, stay with me?</strong>
+            </p>
+            <button class="btn-magic" onclick="confettiExplosion()">Friends Forever! 🤝</button>
+            <p style="margin-top:1rem; font-size:0.8rem; opacity:0.7; cursor:pointer;" onclick="location.reload()">
+                Replay 🔄</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
